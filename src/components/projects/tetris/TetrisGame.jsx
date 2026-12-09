@@ -1,6 +1,6 @@
-// import { useEffect } from "react";
+import { useEffect } from "react";
 import { IoStatsChartSharp } from "react-icons/io5";
-
+import { useTetrisContext } from "./tetris-context";
 // import Board from "./Board";
 // import Keyboard from "./Keyboard";
 // import GameOver from "./GameOver";
@@ -8,7 +8,13 @@ import { IoStatsChartSharp } from "react-icons/io5";
 // import Error from "./Error";
 
 const TetrisGame = () => {
-    // const { gameStatus, showStats, setShowStats, wordError } = useWordleContext();
+    const { 
+        board, 
+        gameStatus,
+        resetGame,        
+        showStats,
+        setShowStats
+    } = useTetrisContext();
 
     // useEffect(() => {
     //     if (wordError) {
@@ -23,19 +29,18 @@ const TetrisGame = () => {
             </div>
             <div className="tetris-stats">
                 <button 
-                    onClick={() => console.log('show stats')}
+                    onClick={() => setShowStats(true)}
                     aria-label="statistic button"
                     alt="Statistics button"
                 >{<IoStatsChartSharp size="1.5em" />}</button>
             </div>
             <div className="tetris-game">
                 {/* Error handling for game loading */}
-                {/* GameBoard */}
-                {/* 
-                    game status
-                    game over
-                 */}
-
+                {gameStatus === 'playing' ? (
+                    <>Game is in Play</>
+                ) : (
+                    <>Game is NOT in play</>
+                )}
             </div>
             {/*  Show Stats?  */}
         </div>

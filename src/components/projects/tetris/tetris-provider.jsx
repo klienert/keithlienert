@@ -4,6 +4,9 @@ import { TetrisContext } from "./tetris-context";
 const TetrisProvider = ( { childeren } ) => {
     // game history
 
+    // stats modal
+    const [showStats, setShowStats] = useState(false);
+
     // game board
     const [board, setBoard] = useState([
         ["", "", "", "", "", "", "", "", "", ""],
@@ -29,18 +32,51 @@ const TetrisProvider = ( { childeren } ) => {
     ]);
 
     const [gameStatus, setGameStatus] = useState('playing'); // playing, won, lost
-    const [tetrominoes, setTetrominoes] = useState([
+    // const [tetrominoes, setTetrominoes] = useState([
         
-    ])
+    // ])
+
+    useEffect(() => {
+        // handle keys
+
+    },[]);
+
+    const resetGame = async () => {
+        // new board
+        setBoard([
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+            ["", "", "", "", "", "", "", "", "", ""],
+        ]);
+
+        setGameStatus('playing'); // 'playing', 'won', 'lost
+    }
+
 
     const value = {
         board, 
         gameStatus,
         resetGame,
-        currGameData,
-        stats,
+        currGameData,        
         showStats,
-        setShowStats,        
+        setShowStats
     }
 
     return (

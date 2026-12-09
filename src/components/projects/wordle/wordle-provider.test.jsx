@@ -3,7 +3,7 @@ import { render, screen, renderHook, act, waitFor } from '@testing-library/react
 import userEvent from '@testing-library/user-event';
 import  WordleProvider  from './wordle-provider';
 import { useWordleContext } from './wordle-context';
-import * as Words from './words/Words';
+
 
 
 // Mock the generateWordSet function
