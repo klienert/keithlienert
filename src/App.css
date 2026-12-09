@@ -186,6 +186,7 @@ body {
     font-weight: 700;
     margin-bottom: 1.5rem;
 }
+
 .about-cols {
     /* display: flex;
     flex-direction: row;
@@ -240,6 +241,14 @@ body {
 /* Projects (/css/pages/projects/projects.css */
 
 /* Contact */
+.contact-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+
+
 
 @media (max-width: 1400px) {
     .app-container {
