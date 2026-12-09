@@ -1,13 +1,15 @@
 import WeatherFetch from '../../components/projects/weather/weatherFetch';
 import Wordle from '../../components/projects/wordle';
 import Trivia from '../../components/projects/trivia';
+import Tetris from '../../components/projects/tetris';
 
 const ProjectView = ({ projectId, onNavClick }) => {
 
     const projectComp = {
         'trivia-app' : Trivia,
         'weather-app' : WeatherFetch,
-        'wordle-game' : Wordle
+        'wordle-game' : Wordle,
+        'tetris-game' : Tetris
     };
 
     const ProjectComponent = projectComp[projectId];

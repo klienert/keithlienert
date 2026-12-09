@@ -25,5 +25,14 @@ export const projectData = [
         tags: ['React', 'API'],
         github: 'https://github.com/klienert',
         featured: false
+    },
+    {
+        id: 'tetris-game',
+        title: 'Tetris Clone',
+        description: 'Basic clone of Tetris',
+        tech: ['JavaScript', 'React'],
+        tags: ['React', 'JS', 'HTML', 'CSS'],
+        featured: false,
+        github: ''
     }
 ]
