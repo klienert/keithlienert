@@ -34,7 +34,6 @@ const Projects = ({ onNavClick }) => {
                                     btnText={<FaGithub size="2em"/>}
                                 />
                             </div>
-                            
                         </article>
                     ))}
                 </div>

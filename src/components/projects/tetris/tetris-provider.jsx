@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect } from "react";
 import { TetrisContext } from "./tetris-context";
 
 const TetrisProvider = ( { childeren } ) => {
@@ -74,7 +74,6 @@ const TetrisProvider = ( { childeren } ) => {
         board, 
         gameStatus,
         resetGame,
-        currGameData,        
         showStats,
         setShowStats
     }

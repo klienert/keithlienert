@@ -47,6 +47,10 @@ function App() {
         return () => window.removeEventListener('hashchange', handleHashChange);
     }, []);
 
+    useEffect(() => {
+        console.log('curr Page? ', currentPage);
+    },[currentPage]);
+
     return (
         <div className="app">
             <div className="app-container">
@@ -61,7 +65,10 @@ function App() {
                     {currentPage.page === 'about' && <About />}
                     {currentPage.page === 'projects' && <Projects onNavClick={handleNavClick}/> }
                     {currentPage.page === 'projectView' && (<>
-                        <ProjectView projectId={currentPage.projectId} onNavClick={handleNavClick} />
+                        <ProjectView 
+                            projectId={currentPage.projectId} 
+                            onNavClick={handleNavClick} 
+                        />
                         <PrimaryButton 
                             clickFn={() => handleNavClick('projects')}
                             btnText={'Back to Projects'}

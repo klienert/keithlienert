@@ -1,7 +1,7 @@
 import WeatherFetch from '../../components/projects/weather/weatherFetch';
 import Wordle from '../../components/projects/wordle';
 import Trivia from '../../components/projects/trivia';
-import Tetris from '../../components/projects/tetris';
+import Tetris from "../../components/projects/tetris";
 
 const ProjectView = ({ projectId, onNavClick }) => {
 
@@ -13,7 +13,7 @@ const ProjectView = ({ projectId, onNavClick }) => {
     };
 
     const ProjectComponent = projectComp[projectId];
-
+        
     if (!ProjectComponent)  {
         return (
             <div className="page-content">

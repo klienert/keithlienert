@@ -32,7 +32,7 @@ export const projectData = [
         description: 'Basic clone of Tetris',
         tech: ['JavaScript', 'React'],
         tags: ['React', 'JS', 'HTML', 'CSS'],
-        featured: false,
-        github: ''
+        featured: true,
+        github: 'https://github.com/klienert',
     }
 ]
